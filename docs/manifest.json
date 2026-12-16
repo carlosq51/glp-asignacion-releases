@@ -1,13 +1,36 @@
 {
-  "name": "Kit GLP · Lista Diaria",
-  "short_name": "Lista Diaria",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#101412",
-  "theme_color": "#1b5e20",
-  "icons": [
-    { "src": "icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
-  ]
+    "name": "Kit GLP · Asignación",
+    "short_name": "Kit GLP",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#121827",
+    "theme_color": "#121827",
+    "description": "Kit GLP — asignación, consulta, inventario y Lista Diaria",
+    "orientation": "portrait",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "scope": "./"
 }

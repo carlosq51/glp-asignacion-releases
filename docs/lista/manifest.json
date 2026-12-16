@@ -1,0 +1,13 @@
+{
+  "name": "Kit GLP · Lista Diaria",
+  "short_name": "Lista Diaria",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101412",
+  "theme_color": "#1b5e20",
+  "icons": [
+    { "src": "icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
+  ]
+}
